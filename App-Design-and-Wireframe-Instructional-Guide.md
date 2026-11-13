@@ -60,13 +60,28 @@ I also practiced creating a Home screen using Justinmind. Moving from a hand-dra
 **Wireframe images:** My existing hand-drawn wireframe, digital three-screen wireframe, and Justinmind Home screen image here.
 
 
+
+
 <img width="1774" height="887" alt="Hand-Drawn Student Assignment Organizer" src="https://github.com/user-attachments/assets/a72ab8a0-2911-4696-b9e3-b3fd21466269" />
+
+
+
 
 
 <img width="1754" height="897" alt="Student Assignment Organizer Wireframe (3)" src="https://github.com/user-attachments/assets/d74d81a0-1c78-4528-8417-2d5c158f401b" />
 
 
+
+
+
 <img width="1440" height="900" alt="AfterMe_Dashboard_Wireframe" src="https://github.com/user-attachments/assets/558e6d3b-2cbb-48fb-b5a6-360e993028bd" />
+
+
+
+
+### My Experience Using Justinmind
+
+I used Justinmind to create and practice designing mobile application screens. I learned how to add text, buttons, and other elements to a screen. Although I did not save the completed design, I took a screenshot of my work while using Justinmind. This experience helped me understand how digital wireframes are created and how I can use these skills to improve my Student Assignment Organizer.
 
 
 ## 5. Applying Google's Design Guidelines
