@@ -58,6 +58,7 @@ This screen helps students view assignments by date.
 I also practiced creating a Home screen using Justinmind. Moving from a hand-drawn sketch to a digital design helped me understand how wireframes support application development.
 
 **Wireframe images:** Add my existing hand-drawn wireframe, digital three-screen wireframe, and Justinmind Home screen image here.
+<img width="1774" height="887" alt="Hand-Drawn Student Assignment Organizer" src="https://github.com/user-attachments/assets/a72ab8a0-2911-4696-b9e3-b3fd21466269" />
 
 ## 5. Applying Google's Design Guidelines
 
